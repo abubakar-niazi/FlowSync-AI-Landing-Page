@@ -1,0 +1,180 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#050505;
+    color:#ffffff;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+button{
+    border:none;
+    outline:none;
+    cursor:pointer;
+    font-family:inherit;
+}
+
+/* -------------variables-------- */
+
+:root{
+
+    --bg-primary:#050505;
+    --bg-secondary:#0b0b0b;
+
+    --border-color:#181818;
+
+    --text-primary:#ffffff;
+    --text-secondary:#a1a1aa;
+
+    --purple:#a855f7;
+    --purple-light:#c084fc;
+
+    --container-width:1200px;
+}
+
+/* ---------reusable------------ */
+
+.container{
+    width:100vw;
+    max-width:var(--container-width);
+    margin:0 auto;
+}
+
+section{
+    padding:100px 0;
+}
+
+/* -----------------------navbar styles */
+/* =========================
+   NAVBAR
+========================= */
+
+header{
+    width:100%;
+    padding-top:18px;
+}
+
+.navbar{
+
+    height:70px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle at center,
+        #d8b4fe 0%,
+        #a855f7 45%,
+        #7e22ce 100%
+    );
+
+    box-shadow:
+    0 0 12px rgba(168,85,247,.6),
+    0 0 35px rgba(168,85,247,.3);
+
+    flex-shrink:0;
+}
+
+.nav-links{
+
+    display:flex;
+    align-items:center;
+    gap:32px;
+
+    padding:12px 28px;
+
+    border:1px solid #151515;
+
+    background:#090909;
+
+    border-radius:999px;
+}
+
+.nav-links a{
+
+    color:#8f8f96;
+
+    font-size:14px;
+    font-weight:500;
+
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:white;
+}
+
+.nav-btn{
+
+    padding:12px 22px;
+
+    border-radius:12px;
+
+    color:white;
+
+    font-size:14px;
+    font-weight:600;
+
+    background:
+    linear-gradient(
+        135deg,
+        #a855f7,
+        #7e22ce
+    );
+
+    box-shadow:
+    0 0 15px rgba(168,85,247,.35);
+
+    transition:.3s;
+}
+
+.nav-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 0 25px rgba(168,85,247,.5);
+}
+
+.hamburger{
+
+    display:none;
+
+    font-size:28px;
+
+    color:white;
+
+    cursor:pointer;
+}
