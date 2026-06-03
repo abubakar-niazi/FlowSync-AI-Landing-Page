@@ -23,3 +23,39 @@
         background-color:var(--bg-primary);
     }
 }
+
+/* hero section responsive styles */
+
+/* for tablets and small desktops */
+@media(max-width:992px){
+
+    .hero h1{
+        font-size:60px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+}
+ /* for mobile devices */
+@media(max-width:768px){
+
+    .hero{
+        padding-top:50px;
+        padding-bottom:80px;
+    }
+
+    .hero h1{
+        font-size:42px;
+        letter-spacing:-1px;
+    }
+
+    .hero-badge{
+        font-size:12px;
+        padding:8px 14px;
+    }
+
+    .hero-dashboard{
+        margin-top:60px;
+    }
+}
