@@ -15,28 +15,30 @@
 </head>
 
 <body>
-
     <!-- Navbar -->
     <header>
         <nav class="navbar container">
 
-            <div class="logo"></div>
+            <a href="#home" aria-label="FlowSync Home">
+                <div class="logo"></div>
+            </a>
 
             <ul class="nav-links">
-                <li><a href="#">Features</a></li>
-                <li><a href="#">Developers</a></li>
-                <li><a href="#">Company</a></li>
-                <li><a href="#">Blog</a></li>
-                <li><a href="#">Changelog</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about-us">About Us</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
 
             <button class="nav-btn">
                 Join waitlist
             </button>
 
-            <div class="hamburger">
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
                 ☰
-            </div>
+            </button>
 
         </nav>
     </header>
@@ -44,7 +46,7 @@
     <!-- Hero -->
 
     <main>
-        <section class="hero">
+        <section class="hero" id="home">
 
             <div class="hero-glow"></div>
 
@@ -88,8 +90,635 @@
             </div>
 
         </section>
+        <!-- trust-section -->
+        <section class="trust-section" id="Partners">
+
+            <div class="container">
+
+                <p class="trust-title">
+                    Helping students, creators, freelancers and teams stay organized.
+                </p>
+
+                <div class="trust-grid">
+
+                    <div class="trust-card">Task Planning</div>
+
+                    <div class="trust-card">AI Scheduling</div>
+
+                    <div class="trust-card">Focus Sessions</div>
+
+                    <div class="trust-card">Habit Tracking</div>
+
+                    <div class="trust-card">Smart Notes</div>
+
+                    <div class="trust-card">Goal Management</div>
+
+                    <div class="trust-card">Team Collaboration</div>
+
+                    <div class="trust-card">Productivity Analytics</div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- features -->
+        <section class="features" id="features">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>
+                        Work smarter with AI-powered planning,
+                        focus management and productivity insights.
+                    </h2>
+
+                    <p>
+                        Everything you need to organize tasks,
+                        manage time and stay productive in one place.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="feature-grid">
+
+                <div class="card card-a">
+
+                    <div class="icon-circle"></div>
+
+                    <h3>AI Task Planner</h3>
+
+                    <p>
+                        Automatically organize your tasks
+                        and priorities for maximum efficiency.
+                    </p>
+
+                </div>
+
+                <div class="card card-b">
+
+                    <img src="assets/images/task-img.jpg" alt="task planner">
+
+                </div>
+
+                <div class="card card-c">
+
+                    <img src="assets/images/focus-img.jpg" alt="focus preview">
+
+                </div>
+
+                <div class="card card-d">
+
+                    <div class="cone-shape"></div>
+
+                    <h3>Focus Assistant</h3>
+
+                    <p>
+                        Eliminate distractions and stay
+                        focused on what matters most.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- about section -->
+        <section class="about-hero" id="about-us">
+
+            <div class="about-glow"></div>
+
+            <div class="container">
+
+                <div class="about-content">
+
+                    <span class="section-tag">
+                        ABOUT FLOWSYNC
+                    </span>
+
+                    <h1>
+                        Built for people who want
+                        to work smarter, not harder.
+                    </h1>
+
+                    <p>
+                        FlowSync AI combines intelligent planning,
+                        focus management and productivity analytics
+                        into one powerful platform.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- story section -->
+        <section class="story">
+
+            <div class="container story-grid">
+
+                <div>
+
+                    <h2>
+                        Why FlowSync Exists
+                    </h2>
+
+                    <p>
+                        Modern productivity tools are often
+                        fragmented. Tasks live in one app,
+                        notes in another, calendars somewhere else.
+
+                        FlowSync brings everything together
+                        using AI to help users organize,
+                        prioritize and execute their work.
+                    </p>
+
+                </div>
+
+                <div class="story-card">
+
+                    <img src="assets/images/about.jpeg" alt="about us" width="100%" height="100%">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- mission section -->
+        <section class="mission">
+
+            <div class="container">
+
+                <div class="mission-grid">
+
+                    <div class="glass-card">
+                        <img src="assets/images/our-mission.jpeg" alt="Our Mission" class="mission-img" width="100%"
+                            height="100%">
+                        <h3>Our Mission</h3>
+
+                        <p>
+                            Help individuals and teams
+                            accomplish more meaningful work
+                            with less stress.
+                        </p>
+
+                    </div>
+
+                    <div class="glass-card">
+                        <img src="assets/images/vision.jpeg" alt="Our Vision" class="vision-img" width="100%"
+                            height="100%">
+                        <h3>Our Vision</h3>
+
+                        <p>
+                            Become the intelligent operating
+                            system for modern productivity.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- stats section -->
+        <section class="stats">
+
+            <div class="container">
+
+                <div class="stats-grid">
+
+                    <div>
+                        <h3>100K+</h3>
+                        <p>Active Users</p>
+                    </div>
+
+                    <div>
+                        <h3>500K+</h3>
+                        <p>Tasks Managed</p>
+                    </div>
+
+                    <div>
+                        <h3>99%</h3>
+                        <p>User Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- testimonial section -->
+        <section class="testimonials" id="testimonials">
+            <div class="testimonial-glow"></div>
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-tag">
+                        TESTIMONIALS
+                    </span>
+
+                    <h2>
+                        Loved by productive people
+                    </h2>
+
+                    <p>
+                        See how FlowSync helps users stay focused,
+                        organized and ahead of schedule.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="testimonial-slider">
+
+                <div class="testimonial-track">
+
+                    <!-- Card 1 -->
+
+                    <div class="testimonial-card">
+
+                        <p>
+                            FlowSync completely changed the way I
+                            manage my university workload. The AI planner
+                            saves me hours every week.
+                        </p>
+
+                        <div class="user">
+
+                            <img src="assets/images/sara.jpg" alt="">
+
+                            <div>
+                                <h4>Sarah Khan</h4>
+                                <span>Computer Science Student</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Card 2 -->
+
+                    <div class="testimonial-card">
+
+                        <p>
+                            The focus sessions helped me eliminate
+                            distractions and finish projects faster
+                            than ever before.
+                        </p>
+
+                        <div class="user">
+
+                            <img src="assets/images/ali.jpg" alt="">
+
+                            <div>
+                                <h4>Ali Raza</h4>
+                                <span>Freelance Developer</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Card 3 -->
+
+                    <div class="testimonial-card">
+
+                        <p>
+                            It feels like having a personal productivity
+                            coach available 24/7.
+                        </p>
+
+                        <div class="user">
+
+                            <img src="assets/images/ahmad.jpg" alt="">
+
+                            <div>
+                                <h4>Ahmed Hassan</h4>
+                                <span>Startup Founder</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Duplicate cards for infinite loop -->
+
+                    <div class="testimonial-card">
+
+                        <p>
+                            FlowSync completely changed the way I
+                            manage my university workload.
+                        </p>
+
+                        <div class="user">
+
+                            <img src="assets/images/sara.jpg" alt="">
+
+                            <div>
+                                <h4>Sarah Khan</h4>
+                                <span>Computer Science Student</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="testimonial-card">
+
+                        <p>
+                            The focus sessions helped me eliminate
+                            distractions and finish projects faster.
+                        </p>
+
+                        <div class="user">
+
+                            <img src="assets/images/ali.jpg" alt="">
+
+                            <div>
+                                <h4>Ali Raza</h4>
+                                <span>Freelance Developer</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- pricing section -->
+        <section class="pricing" id="pricing">
+            <div class="pricing-glow"></div>
+            <div class="container">
+
+                <div class="pricing-header">
+
+                    <span class="section-tag">
+                        PRICING
+                    </span>
+
+                    <h2>
+                        Simple pricing for everyone
+                    </h2>
+
+                    <p>
+                        Choose a plan that matches your productivity goals.
+                    </p>
+
+                </div>
+
+                <div class="pricing-grid">
+
+                    <!-- STARTER -->
+
+                    <div class="price-card">
+
+                        <h3>Starter</h3>
+
+                        <div class="price">
+                            $0
+                            <span>/month</span>
+                        </div>
+
+                        <p class="plan-desc">
+                            Perfect for individuals getting started.
+                        </p>
+
+                        <ul class="features-list">
+                            <li>✓ AI Task Management</li>
+                            <li>✓ Basic Analytics</li>
+                            <li>✓ Daily Planning</li>
+                            <li>✓ Up to 100 Tasks</li>
+                        </ul>
+
+                        <button class="plan-btn">
+                            Get Started
+                        </button>
+
+                    </div>
+
+                    <!-- PRO -->
+
+                    <div class="price-card featured">
+
+                        <div class="popular-badge">
+                            Most Popular
+                        </div>
+
+                        <h3>Pro</h3>
+
+                        <div class="price">
+                            $19
+                            <span>/month</span>
+                        </div>
+
+                        <p class="plan-desc">
+                            For professionals who want maximum productivity.
+                        </p>
+
+                        <ul class="features-list">
+                            <li>✓ Everything in Starter</li>
+                            <li>✓ Unlimited Tasks</li>
+                            <li>✓ AI Scheduling</li>
+                            <li>✓ Smart Focus Sessions</li>
+                            <li>✓ Advanced Analytics</li>
+                            <li>✓ Priority Support</li>
+                        </ul>
+
+                        <button class="plan-btn featured-btn">
+                            Start Free Trial
+                        </button>
+
+                    </div>
+
+                    <!-- TEAM -->
+
+                    <div class="price-card">
+
+                        <h3>Team</h3>
+
+                        <div class="price">
+                            $49
+                            <span>/month</span>
+                        </div>
+
+                        <p class="plan-desc">
+                            Built for teams and organizations.
+                        </p>
+
+                        <ul class="features-list">
+                            <li>✓ Everything in Pro</li>
+                            <li>✓ Team Workspaces</li>
+                            <li>✓ Shared Projects</li>
+                            <li>✓ Team Analytics</li>
+                            <li>✓ Admin Controls</li>
+                            <li>✓ Dedicated Support</li>
+                        </ul>
+
+                        <button class="plan-btn">
+                            Contact Sales
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+  
+        <!-- about section  -->
+         <section class="contact">
+
+    <div class="contact-glow"></div>
+
+    <div class="container">
+
+        <div class="contact-header">
+
+            <span class="section-tag">
+                CONTACT US
+            </span>
+
+            <h1>
+                Let's build better productivity together
+            </h1>
+
+            <p>
+                Have questions about FlowSync AI?
+                We'd love to hear from you.
+            </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            <!-- Left Side -->
+
+            <div class="contact-info">
+
+                <div class="info-card">
+
+                    <h3>Email</h3>
+                    <p>hello@flowsync.ai</p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h3>Phone</h3>
+                    <p>+92 300 1234567</p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h3>Location</h3>
+                    <p>Pakistan</p>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">GitHub</a>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+
+            <form class="contact-form">
+
+                <div class="input-group">
+
+                    <label>Full Name</label>
+
+                    <input
+                        type="text"
+                        placeholder="Enter your name"
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Email Address</label>
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Subject</label>
+
+                    <input
+                        type="text"
+                        placeholder="How can we help?"
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Message</label>
+
+                    <textarea
+                        rows="6"
+                        placeholder="Write your message..."
+                    ></textarea>
+
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- Footer / Contact section -->
+        <footer id="contact" class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <div class="logo"></div>
+                        <p>FlowSync AI - Your intelligent productivity system.</p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Contact Us</h4>
+                        <ul>
+                            <li><a href="mailto:hello@flowsync.ai">hello@flowsync.ai</a></li>
+                            <li>1-800-FLOW-SYNC</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 FlowSync AI. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
     </main>
 
+    <script src="js/main.js"></script>
 </body>
 
-</html>
+</html>>

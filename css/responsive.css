@@ -17,10 +17,13 @@
         display:flex;
         flex-direction:column;
         position:absolute;
-        top:80px;
+        top:70px;
         left:0;
         width:100%;
         background-color:var(--bg-primary);
+        z-index: 100;
+        padding: 20px;
+        border-radius: 0 0 10px 10px;
     }
 }
 
@@ -57,5 +60,85 @@
 
     .hero-dashboard{
         margin-top:60px;
+    }
+}
+
+/* features section responsive styles */ 
+@media(max-width:768px){
+
+    .trust-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .feature-grid{
+
+        grid-template-columns:1fr;
+
+        grid-template-rows:auto;
+    }
+
+    .section-heading h2{
+        font-size:36px;
+    }
+
+    .card{
+        min-height:280px;
+    }
+}
+
+/* pricing section responsive styles */
+@media(max-width:992px){
+
+    .pricing-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .featured{
+
+        transform:none;
+    }
+
+    .pricing-header h2{
+
+        font-size:40px;
+    }
+
+    .price{
+
+        font-size:52px;
+    }
+}
+
+/* testimonials section responsive styles  */
+@media(max-width:768px){
+
+    .testimonial-card{
+
+        width:300px;
+    }
+
+    .testimonial-track{
+
+        gap:18px;
+    }
+}
+
+/* contact resposive */
+@media(max-width:900px){
+
+    .contact-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .contact-header h1{
+
+        font-size:42px;
+    }
+
+    .contact-form{
+
+        padding:25px;
     }
 }
